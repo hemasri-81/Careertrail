@@ -4,14 +4,7 @@ Empowering campuses with intelligent career management, one click at a time!
 
 ***
 
-## 🚀 Overview
-
-**CareerTrail** is an **AI-integrated college placement management portal** built using the **MEAN Stack (MongoDB, Express, Angular, Node.js)** and **AIML** components for automated analysis and intelligent predictions.  
-The platform streamlines the interaction between **students, recruiters, and administrators** by offering tools for **resume tracking, ATS scoring, job recommendations, and LinkedIn optimization** — all in one place.
-
-***
-
-## 💡 Key Features
+💡 Key Features
 
 ### 🎯 Student Panel
 - 🌐 Create & manage professional **student profiles**.
